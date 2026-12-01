@@ -45,6 +45,8 @@ module.exports = {
       extends: ['plugin:@typescript-eslint/recommended', 'prettier'],
       rules: {
         indent: 'off',
+        // md-to-pdf config keys are snake_case (`pdf_options`, ...).
+        camelcase: ['error', { properties: 'never' }],
         'no-unused-vars': 'off',
         '@typescript-eslint/no-unused-vars': [
           'error',
