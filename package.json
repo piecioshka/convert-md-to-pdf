@@ -14,7 +14,8 @@
     "build": "tsc",
     "test": "jest --verbose",
     "coverage": "jest --coverage",
-    "lint": "eslint . --ext .js,.ts"
+    "lint": "eslint . --ext .js,.ts",
+    "prepack": "npm run build"
   },
   "dependencies": {
     "duplexer": "^0.1.2",
